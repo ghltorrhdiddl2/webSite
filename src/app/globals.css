@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/*
+  회사 컬러는 여기 한 곳에서 관리합니다.
+  - brand: 로고의 초록색 (명함 로고에서 추출)
+  - ink:   로고 글자의 진회색
+  Tailwind 클래스에서 bg-brand, text-brand, text-ink 처럼 쓸 수 있습니다.
+*/
+@theme {
+  --color-brand: #038066;
+  --color-brand-dark: #02654f;
+  --color-brand-light: #e6f3f0;
+  --color-ink: #1a1a1a;
+  --color-gray-text: #333333;
+  --font-sans: var(--font-noto-sans-kr), system-ui, sans-serif;
+}
+
+body {
+  color: var(--color-gray-text);
+  background: #ffffff;
+  word-break: keep-all;
+}
