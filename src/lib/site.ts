@@ -15,6 +15,7 @@ export const navItems = [
   { href: "/company", label: "회사소개" },
   { href: "/business", label: "사업분야" },
   { href: "/solution", label: "제품·솔루션" },
+  { href: "/traffic", label: "교통량 대시보드" },
   { href: "/news", label: "소식" },
   { href: "/contact", label: "문의하기" },
 ];
